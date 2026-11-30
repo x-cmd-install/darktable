@@ -14,13 +14,13 @@ x install darktable
 
 ## Code insight
 
-Total: **803,707** lines of code across **1057** files in the top 5 languages.
+Total: **803,794** lines of code across **1057** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 443,134 | 68,905 | 68,150 | 598 |
+| C | 443,167 | 68,916 | 68,152 | 598 |
 | Json | 215,275 | 0 | 0 | 10 |
-| CHeader | 31,845 | 20,453 | 8,326 | 358 |
+| CHeader | 31,895 | 20,473 | 8,328 | 358 |
 | Lua | 29,080 | 136 | 414 | 15 |
 | Svg | 19,508 | 75 | 74 | 76 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `nightly` (2026-10-04)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 13,525 · **Forks**: 1,536 · **Open issues**: 9,695 · **Contributors**: 583
+- **Stars**: 13,534 · **Forks**: 1,537 · **Open issues**: 9,701 · **Contributors**: 583
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 11739 · **Open PRs**: 109 · **Closed issues**: 9166 · **Open issues**: 529 · **Commits**: 48803
+- **Releases**: 84 · **Merged PRs**: 11749 · **Open PRs**: 109 · **Closed issues**: 9169 · **Open issues**: 532 · **Commits**: 48819
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 257 | 48 | 49 | 56 | 463 |
-| last60d | 2026-09-30 | 2 | 487 | 58 | 147 | 104 | 1173 |
-| 90d | 2026-08-31 | 2 | 697 | 69 | 222 | 142 | 1539 |
-| last180d | 2026-06-02 | 4 | 1097 | 92 | 483 | 253 | 2385 |
-| 360d | 2025-12-04 | 6 | 1839 | 103 | 861 | 400 | 3981 |
-| last720d | 2024-12-09 | 10 | 2683 | 106 | 1708 | 465 | 6135 |
+| 30d | 2026-10-31 | 1 | 254 | 46 | 48 | 57 | 479 |
+| last60d | 2026-10-01 | 2 | 490 | 58 | 141 | 107 | 1189 |
+| 90d | 2026-09-01 | 2 | 696 | 69 | 217 | 144 | 1555 |
+| last180d | 2026-06-03 | 4 | 1100 | 92 | 484 | 258 | 2401 |
+| 360d | 2025-12-05 | 6 | 1846 | 103 | 858 | 404 | 3997 |
+| last720d | 2024-12-10 | 10 | 2689 | 106 | 1708 | 468 | 6151 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for darktable lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:16:31Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:44:02Z._
