@@ -14,13 +14,13 @@ x install darktable
 
 ## 代码洞察
 
-合计: **804,395** 行代码（覆盖前 5 种语言、共 **1059** 个文件）。
+合计: **804,314** 行代码（覆盖前 5 种语言、共 **1058** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 443,726 | 69,117 | 68,222 | 600 |
+| C | 443,706 | 69,123 | 68,212 | 600 |
 | Json | 215,336 | 0 | 0 | 10 |
-| CHeader | 31,853 | 20,504 | 8,315 | 358 |
+| CHeader | 31,789 | 20,464 | 8,293 | 357 |
 | Lua | 29,080 | 136 | 414 | 15 |
 | Svg | 19,508 | 75 | 74 | 76 |
 
@@ -43,27 +43,27 @@ x install darktable
 ## 发布
 
 - **最新版本**: `nightly` (2026-10-04)
-- **最近提交**: 2026-12-07
+- **最近提交**: 2026-12-08
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 13,583 · **Fork**: 1,543 · **开放 issue**: 9,730 · **贡献者**: 584
+- **Star**: 13,587 · **Fork**: 1,544 · **开放 issue**: 9,732 · **贡献者**: 584
 
 ## 累计统计
 
-- **发布数**: 84 · **已合并 PR**: 11806 · **开放 PR**: 124 · **已关闭 issue**: 9196 · **开放 issue**: 534 · **提交数**: 48927
+- **发布数**: 84 · **已合并 PR**: 11817 · **开放 PR**: 121 · **已关闭 issue**: 9201 · **开放 issue**: 531 · **提交数**: 48943
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 201 | 51 | 48 | 54 | 344 |
-| last60d | 2026-10-09 | 1 | 495 | 76 | 143 | 103 | 1183 |
-| 90d | 2026-09-09 | 2 | 690 | 83 | 213 | 141 | 1563 |
-| last180d | 2026-06-11 | 4 | 1122 | 105 | 497 | 258 | 2477 |
-| 360d | 2025-12-13 | 6 | 1885 | 118 | 866 | 400 | 4073 |
-| last720d | 2024-12-18 | 10 | 2723 | 121 | 1720 | 470 | 6225 |
+| 30d | 2026-11-09 | 1 | 208 | 46 | 50 | 51 | 361 |
+| last60d | 2026-10-10 | 1 | 503 | 73 | 144 | 98 | 1200 |
+| 90d | 2026-09-10 | 2 | 695 | 79 | 214 | 138 | 1580 |
+| last180d | 2026-06-12 | 4 | 1130 | 102 | 500 | 254 | 2494 |
+| 360d | 2025-12-14 | 6 | 1894 | 115 | 870 | 395 | 4090 |
+| last720d | 2024-12-19 | 10 | 2732 | 118 | 1723 | 467 | 6241 |
 
 ## Release 资产
 
@@ -79,6 +79,24 @@ x install darktable
 | [darktable-5.6.2.tar.xz](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2.tar.xz) | 8.1 MiB | `other` |
 | [darktable-5.6.2.tar.xz.asc](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2.tar.xz.asc) | 195 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/darktable) 上共有 **178** 个发行版报告此项目。**52** 个 ✅ 已是最新上游版本，**93** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `5.4.1` | ⚠️ outdated |
+| Debian 14 | `5.4.1` | ⚠️ outdated |
+| Debian 13 | `5.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `5.4.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.6.1` | ⚠️ outdated |
+| Arch | `5.6.2` | ✅ latest |
+| Fedora rawhide | `5.6.1` | ⚠️ outdated |
+| Nix unstable | `5.6.2` | ✅ latest |
+| Void | `5.6.2` | ✅ latest |
+| Alpine edge | `5.6.2` | ✅ latest |
+| openSUSE Tumbleweed | `5.6.2` | ✅ latest |
+
 ## 改进这些数据
 
 darktable 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `darktable` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -88,4 +106,4 @@ darktable 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T11:03:16Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:19:42Z._

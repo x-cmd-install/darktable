@@ -14,13 +14,13 @@ x install darktable
 
 ## Code insight
 
-Total: **804,395** lines of code across **1059** files in the top 5 languages.
+Total: **804,314** lines of code across **1058** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 443,726 | 69,117 | 68,222 | 600 |
+| C | 443,706 | 69,123 | 68,212 | 600 |
 | Json | 215,336 | 0 | 0 | 10 |
-| CHeader | 31,853 | 20,504 | 8,315 | 358 |
+| CHeader | 31,789 | 20,464 | 8,293 | 357 |
 | Lua | 29,080 | 136 | 414 | 15 |
 | Svg | 19,508 | 75 | 74 | 76 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `nightly` (2026-10-04)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-08
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 13,583 · **Forks**: 1,543 · **Open issues**: 9,730 · **Contributors**: 584
+- **Stars**: 13,587 · **Forks**: 1,544 · **Open issues**: 9,732 · **Contributors**: 584
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 11806 · **Open PRs**: 124 · **Closed issues**: 9196 · **Open issues**: 534 · **Commits**: 48927
+- **Releases**: 84 · **Merged PRs**: 11817 · **Open PRs**: 121 · **Closed issues**: 9201 · **Open issues**: 531 · **Commits**: 48943
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 201 | 51 | 48 | 54 | 344 |
-| last60d | 2026-10-09 | 1 | 495 | 76 | 143 | 103 | 1183 |
-| 90d | 2026-09-09 | 2 | 690 | 83 | 213 | 141 | 1563 |
-| last180d | 2026-06-11 | 4 | 1122 | 105 | 497 | 258 | 2477 |
-| 360d | 2025-12-13 | 6 | 1885 | 118 | 866 | 400 | 4073 |
-| last720d | 2024-12-18 | 10 | 2723 | 121 | 1720 | 470 | 6225 |
+| 30d | 2026-11-09 | 1 | 208 | 46 | 50 | 51 | 361 |
+| last60d | 2026-10-10 | 1 | 503 | 73 | 144 | 98 | 1200 |
+| 90d | 2026-09-10 | 2 | 695 | 79 | 214 | 138 | 1580 |
+| last180d | 2026-06-12 | 4 | 1130 | 102 | 500 | 254 | 2494 |
+| 360d | 2025-12-14 | 6 | 1894 | 115 | 870 | 395 | 4090 |
+| last720d | 2024-12-19 | 10 | 2732 | 118 | 1723 | 467 | 6241 |
 
 ## Release assets
 
@@ -79,6 +79,24 @@ Lowest-scoring checks:
 | [darktable-5.6.2.tar.xz](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2.tar.xz) | 8.1 MiB | `other` |
 | [darktable-5.6.2.tar.xz.asc](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2.tar.xz.asc) | 195 B | `other` |
 
+## Distribution status
+
+Reported by **178** distros on [repology.org](https://repology.org/project/darktable). **52** are ✅ on the latest upstream release, **93** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `5.4.1` | ⚠️ outdated |
+| Debian 14 | `5.4.1` | ⚠️ outdated |
+| Debian 13 | `5.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `5.4.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.6.1` | ⚠️ outdated |
+| Arch | `5.6.2` | ✅ latest |
+| Fedora rawhide | `5.6.1` | ⚠️ outdated |
+| Nix unstable | `5.6.2` | ✅ latest |
+| Void | `5.6.2` | ✅ latest |
+| Alpine edge | `5.6.2` | ✅ latest |
+| openSUSE Tumbleweed | `5.6.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for darktable lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `darktable` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +106,4 @@ Install metadata for darktable lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:03:15Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:19:40Z._
