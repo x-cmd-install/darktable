@@ -14,11 +14,11 @@ x install darktable
 
 ## Code insight
 
-Total: **804,543** lines of code across **1058** files in the top 5 languages.
+Total: **804,574** lines of code across **1058** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 443,919 | 69,230 | 68,229 | 600 |
+| C | 443,947 | 69,238 | 68,233 | 600 |
 | Json | 215,266 | 0 | 0 | 10 |
 | CHeader | 31,821 | 20,480 | 8,301 | 357 |
 | Lua | 29,080 | 136 | 414 | 15 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,634 · **Forks**: 1,549 · **Open issues**: 9,751 · **Contributors**: 585
+- **Stars**: 13,637 · **Forks**: 1,550 · **Open issues**: 9,752 · **Contributors**: 585
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 11885 · **Open PRs**: 122 · **Closed issues**: 9227 · **Open issues**: 524 · **Commits**: 49058
+- **Releases**: 84 · **Merged PRs**: 11893 · **Open PRs**: 118 · **Closed issues**: 9228 · **Open issues**: 524 · **Commits**: 49072
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 206 | 35 | 46 | 53 | 354 |
-| last60d | 2026-10-17 | 1 | 519 | 69 | 128 | 95 | 1182 |
-| 90d | 2026-09-17 | 2 | 716 | 79 | 214 | 132 | 1624 |
-| last180d | 2026-06-19 | 4 | 1167 | 98 | 502 | 250 | 2573 |
-| 360d | 2025-12-21 | 6 | 1933 | 116 | 869 | 393 | 4188 |
-| last720d | 2024-12-26 | 9 | 2785 | 119 | 1711 | 463 | 6343 |
+| 30d | 2026-11-17 | 1 | 207 | 31 | 42 | 51 | 367 |
+| last60d | 2026-10-18 | 1 | 519 | 64 | 123 | 93 | 1195 |
+| 90d | 2026-09-18 | 2 | 715 | 75 | 214 | 132 | 1637 |
+| last180d | 2026-06-20 | 4 | 1170 | 93 | 500 | 249 | 2586 |
+| 360d | 2025-12-22 | 5 | 1939 | 112 | 869 | 392 | 4201 |
+| last720d | 2024-12-27 | 9 | 2792 | 115 | 1706 | 463 | 6357 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for darktable lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:52:26Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:50:49Z._
