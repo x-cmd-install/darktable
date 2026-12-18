@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `nightly` (2026-10-04)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 13,637 · **Forks**: 1,550 · **Open issues**: 9,752 · **Contributors**: 585
+- **Stars**: 13,644 · **Forks**: 1,549 · **Open issues**: 9,754 · **Contributors**: 585
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 11893 · **Open PRs**: 118 · **Closed issues**: 9228 · **Open issues**: 524 · **Commits**: 49072
+- **Releases**: 84 · **Merged PRs**: 11900 · **Open PRs**: 119 · **Closed issues**: 9231 · **Open issues**: 523 · **Commits**: 49083
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 207 | 31 | 42 | 51 | 367 |
-| last60d | 2026-10-18 | 1 | 519 | 64 | 123 | 93 | 1195 |
-| 90d | 2026-09-18 | 2 | 715 | 75 | 214 | 132 | 1637 |
-| last180d | 2026-06-20 | 4 | 1170 | 93 | 500 | 249 | 2586 |
-| 360d | 2025-12-22 | 5 | 1939 | 112 | 869 | 392 | 4201 |
-| last720d | 2024-12-27 | 9 | 2792 | 115 | 1706 | 463 | 6357 |
+| 30d | 2026-11-18 | 1 | 207 | 32 | 42 | 51 | 378 |
+| last60d | 2026-10-19 | 1 | 524 | 65 | 118 | 94 | 1206 |
+| 90d | 2026-09-19 | 2 | 712 | 75 | 213 | 133 | 1648 |
+| last180d | 2026-06-21 | 4 | 1175 | 94 | 495 | 248 | 2597 |
+| 360d | 2025-12-23 | 5 | 1944 | 113 | 866 | 392 | 4212 |
+| last720d | 2024-12-28 | 9 | 2793 | 116 | 1701 | 463 | 6368 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for darktable lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:50:49Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:10:46Z._
