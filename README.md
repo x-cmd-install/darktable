@@ -42,42 +42,42 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `nightly` (2026-10-04)
+- **Latest**: `nightly` (2026-12-21)
 - **Last commit**: 2026-12-20
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 13,680 · **Forks**: 1,557 · **Open issues**: 9,758 · **Contributors**: 586
+- **Stars**: 13,731 · **Forks**: 1,558 · **Open issues**: 9,765 · **Contributors**: 586
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 11923 · **Open PRs**: 124 · **Closed issues**: 9250 · **Open issues**: 508 · **Commits**: 49117
+- **Releases**: 85 · **Merged PRs**: 11923 · **Open PRs**: 126 · **Closed issues**: 9254 · **Open issues**: 511 · **Commits**: 49117
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 213 | 32 | 38 | 48 | 346 |
-| last60d | 2026-10-22 | 1 | 515 | 71 | 108 | 92 | 1105 |
-| 90d | 2026-09-22 | 2 | 720 | 80 | 211 | 128 | 1626 |
-| last180d | 2026-06-24 | 3 | 1188 | 99 | 497 | 239 | 2609 |
-| 360d | 2025-12-26 | 5 | 1958 | 118 | 871 | 380 | 4203 |
-| last720d | 2024-12-31 | 9 | 2809 | 121 | 1704 | 450 | 6385 |
+| 30d | 2026-11-22 | 2 | 210 | 34 | 38 | 53 | 346 |
+| last60d | 2026-10-23 | 2 | 505 | 72 | 106 | 96 | 1105 |
+| 90d | 2026-09-23 | 3 | 713 | 82 | 212 | 133 | 1626 |
+| last180d | 2026-06-25 | 4 | 1187 | 101 | 496 | 242 | 2609 |
+| 360d | 2025-12-27 | 6 | 1955 | 120 | 870 | 384 | 4203 |
+| last720d | 2025-01-01 | 10 | 2807 | 123 | 1701 | 453 | 6381 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [Darktable-5.6.2-aarch64.AppImage](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/Darktable-5.6.2-aarch64.AppImage) | 163.7 MiB | `other` |
-| [Darktable-5.6.2-aarch64.AppImage.zsync](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/Darktable-5.6.2-aarch64.AppImage.zsync) | 286.7 KiB | `other` |
-| [darktable-5.6.2-arm64.dmg](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2-arm64.dmg) | 84.8 MiB | `other` |
-| [darktable-5.6.2-win64.exe](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2-win64.exe) | 132.4 MiB | `native/win/x64` |
-| [darktable-5.6.2-woa64.exe](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2-woa64.exe) | 102.9 MiB | `other` |
-| [Darktable-5.6.2-x86_64.AppImage](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/Darktable-5.6.2-x86_64.AppImage) | 170.1 MiB | `other` |
-| [Darktable-5.6.2-x86_64.AppImage.zsync](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/Darktable-5.6.2-x86_64.AppImage.zsync) | 297.9 KiB | `other` |
-| [darktable-5.6.2.tar.xz](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2.tar.xz) | 8.1 MiB | `other` |
-| [darktable-5.6.2.tar.xz.asc](https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2.tar.xz.asc) | 195 B | `other` |
+| [Darktable-5.8.0-aarch64.AppImage](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/Darktable-5.8.0-aarch64.AppImage) | 170.6 MiB | `other` |
+| [Darktable-5.8.0-aarch64.AppImage.zsync](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/Darktable-5.8.0-aarch64.AppImage.zsync) | 298.8 KiB | `other` |
+| [darktable-5.8.0-arm64.dmg](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-arm64.dmg) | 109.3 MiB | `other` |
+| [darktable-5.8.0-win64.exe](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-win64.exe) | 143.7 MiB | `native/win/x64` |
+| [darktable-5.8.0-woa64.exe](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-woa64.exe) | 106.8 MiB | `other` |
+| [Darktable-5.8.0-x86_64.AppImage](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/Darktable-5.8.0-x86_64.AppImage) | 177.3 MiB | `other` |
+| [Darktable-5.8.0-x86_64.AppImage.zsync](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/Darktable-5.8.0-x86_64.AppImage.zsync) | 310.4 KiB | `other` |
+| [darktable-5.8.0.tar.xz](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0.tar.xz) | 10.5 MiB | `other` |
+| [darktable-5.8.0.tar.xz.asc](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0.tar.xz.asc) | 195 B | `other` |
 
 ## Improve this data
 
@@ -88,4 +88,4 @@ Install metadata for darktable lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:27:04Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:41:46Z._
