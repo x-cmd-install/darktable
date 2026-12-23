@@ -26,7 +26,7 @@ Total: **804,634** lines of code across **1058** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.7 / 10**
+Overall score: **5.6 / 10**
 
 Lowest-scoring checks:
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,731 · **Forks**: 1,558 · **Open issues**: 9,765 · **Contributors**: 586
+- **Stars**: 13,766 · **Forks**: 1,563 · **Open issues**: 9,769 · **Contributors**: 586
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 11923 · **Open PRs**: 126 · **Closed issues**: 9254 · **Open issues**: 511 · **Commits**: 49117
+- **Releases**: 85 · **Merged PRs**: 11923 · **Open PRs**: 136 · **Closed issues**: 9256 · **Open issues**: 513 · **Commits**: 49117
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 210 | 34 | 38 | 53 | 346 |
-| last60d | 2026-10-23 | 2 | 505 | 72 | 106 | 96 | 1105 |
-| 90d | 2026-09-23 | 3 | 713 | 82 | 212 | 133 | 1626 |
-| last180d | 2026-06-25 | 4 | 1187 | 101 | 496 | 242 | 2609 |
-| 360d | 2025-12-27 | 6 | 1955 | 120 | 870 | 384 | 4203 |
-| last720d | 2025-01-01 | 10 | 2807 | 123 | 1701 | 453 | 6381 |
+| 30d | 2026-11-23 | 2 | 202 | 45 | 38 | 53 | 346 |
+| last60d | 2026-10-24 | 2 | 500 | 82 | 105 | 95 | 1105 |
+| 90d | 2026-09-24 | 3 | 706 | 93 | 213 | 135 | 1626 |
+| last180d | 2026-06-26 | 4 | 1186 | 112 | 495 | 244 | 2609 |
+| 360d | 2025-12-28 | 6 | 1954 | 130 | 867 | 382 | 4203 |
+| last720d | 2025-01-02 | 10 | 2805 | 133 | 1700 | 455 | 6379 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for darktable lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:41:46Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:54:14Z._
