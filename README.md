@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,821 · **Forks**: 1,565 · **Open issues**: 9,772 · **Contributors**: 586
+- **Stars**: 13,835 · **Forks**: 1,570 · **Open issues**: 9,777 · **Contributors**: 586
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 11928 · **Open PRs**: 136 · **Closed issues**: 9267 · **Open issues**: 505 · **Commits**: 49126
+- **Releases**: 85 · **Merged PRs**: 11928 · **Open PRs**: 140 · **Closed issues**: 9269 · **Open issues**: 508 · **Commits**: 49126
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 203 | 47 | 38 | 50 | 354 |
-| last60d | 2026-10-26 | 2 | 489 | 82 | 101 | 96 | 1113 |
-| 90d | 2026-09-26 | 3 | 696 | 93 | 209 | 132 | 1634 |
-| last180d | 2026-06-28 | 4 | 1183 | 112 | 491 | 242 | 2617 |
-| 360d | 2025-12-30 | 6 | 1949 | 130 | 863 | 381 | 4211 |
-| last720d | 2025-01-04 | 10 | 2805 | 133 | 1701 | 448 | 6376 |
+| 30d | 2026-11-26 | 2 | 197 | 51 | 37 | 52 | 354 |
+| last60d | 2026-10-27 | 2 | 484 | 86 | 99 | 99 | 1113 |
+| 90d | 2026-09-27 | 3 | 689 | 95 | 210 | 135 | 1634 |
+| last180d | 2026-06-29 | 4 | 1180 | 114 | 489 | 245 | 2617 |
+| 360d | 2025-12-31 | 6 | 1948 | 134 | 858 | 384 | 4211 |
+| last720d | 2025-01-05 | 10 | 2804 | 137 | 1697 | 451 | 6376 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for darktable lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:54:19Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:49:25Z._
