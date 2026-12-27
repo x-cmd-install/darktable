@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,835 · **Forks**: 1,570 · **Open issues**: 9,777 · **Contributors**: 586
+- **Stars**: 13,848 · **Forks**: 1,572 · **Open issues**: 9,783 · **Contributors**: 586
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 11928 · **Open PRs**: 140 · **Closed issues**: 9269 · **Open issues**: 508 · **Commits**: 49126
+- **Releases**: 85 · **Merged PRs**: 11928 · **Open PRs**: 146 · **Closed issues**: 9274 · **Open issues**: 509 · **Commits**: 49126
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 197 | 51 | 37 | 52 | 354 |
-| last60d | 2026-10-27 | 2 | 484 | 86 | 99 | 99 | 1113 |
-| 90d | 2026-09-27 | 3 | 689 | 95 | 210 | 135 | 1634 |
-| last180d | 2026-06-29 | 4 | 1180 | 114 | 489 | 245 | 2617 |
-| 360d | 2025-12-31 | 6 | 1948 | 134 | 858 | 384 | 4211 |
-| last720d | 2025-01-05 | 10 | 2804 | 137 | 1697 | 451 | 6376 |
+| 30d | 2026-11-27 | 2 | 189 | 56 | 37 | 56 | 262 |
+| last60d | 2026-10-28 | 2 | 471 | 92 | 97 | 103 | 874 |
+| 90d | 2026-09-28 | 3 | 683 | 101 | 206 | 140 | 1540 |
+| last180d | 2026-06-30 | 4 | 1175 | 119 | 487 | 245 | 2577 |
+| 360d | 2026-01-01 | 6 | 1945 | 140 | 858 | 387 | 4175 |
+| last720d | 2025-01-06 | 10 | 2801 | 143 | 1692 | 454 | 6375 |
 
 ## Release assets
 
@@ -79,6 +79,24 @@ Lowest-scoring checks:
 | [darktable-5.8.0.tar.xz](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0.tar.xz) | 10.5 MiB | `other` |
 | [darktable-5.8.0.tar.xz.asc](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0.tar.xz.asc) | 195 B | `other` |
 
+## Distribution status
+
+Reported by **182** distros on [repology.org](https://repology.org/project/darktable). **26** are ✅ on the latest upstream release, **120** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `5.4.1` | ⚠️ outdated |
+| Debian 14 | `5.4.1` | ⚠️ outdated |
+| Debian 13 | `5.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `5.4.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.6.1` | ⚠️ outdated |
+| Arch | `5.6.2` | ⚠️ outdated |
+| Fedora rawhide | `5.6.1` | ⚠️ outdated |
+| Nix unstable | `5.6.2` | ⚠️ outdated |
+| Void | `5.8.0` | ✅ latest |
+| Alpine edge | `5.6.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `5.8.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for darktable lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `darktable` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +106,4 @@ Install metadata for darktable lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:49:25Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:34:51Z._
