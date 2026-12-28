@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 178915848,
       "digest": "sha256:ae0b62258c2d8f7046d0078ed5d6bf70d20a0872ef274f5397b43effa293164f",
-      "download_count": 1111,
+      "download_count": 1246,
       "created_at": "2026-12-20T17:35:22Z",
       "updated_at": "2026-12-20T17:35:28Z",
       "browser_download_url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/Darktable-5.8.0-aarch64.AppImage"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 306003,
       "digest": "sha256:7fdd0eeb532a55cbe757c9adcc57a3c1f4c619405b4c118da08bdfaf6d451bbe",
-      "download_count": 62,
+      "download_count": 78,
       "created_at": "2026-12-20T17:35:21Z",
       "updated_at": "2026-12-20T17:35:21Z",
       "browser_download_url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/Darktable-5.8.0-aarch64.AppImage.zsync"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 114583854,
       "digest": "sha256:2f00950dfbd24a56048d642c4b1fa1c7a97c0209d28d9483f2a4c40332dd1cf6",
-      "download_count": 9153,
+      "download_count": 10729,
       "created_at": "2026-12-20T17:35:39Z",
       "updated_at": "2026-12-20T17:35:43Z",
       "browser_download_url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-arm64.dmg"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 150672808,
       "digest": "sha256:0ae2931bd4b073a044d310b8d3e4b9499f772ab93b0c9b40fa7275ea6d0a5b89",
-      "download_count": 29580,
+      "download_count": 34369,
       "created_at": "2026-12-20T17:35:28Z",
       "updated_at": "2026-12-20T17:35:33Z",
       "browser_download_url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-win64.exe"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 112021403,
       "digest": "sha256:55a95767c55f264ef8eb2166589a0f172ea790ff549f2ae6fdf90ad6e6f05f66",
-      "download_count": 2191,
+      "download_count": 2580,
       "created_at": "2026-12-20T17:35:34Z",
       "updated_at": "2026-12-20T17:35:38Z",
       "browser_download_url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-woa64.exe"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 185870840,
       "digest": "sha256:62dd003880061ca3840ec5087bfbf0a3873afffde55fedbd992a3a91d9607346",
-      "download_count": 4503,
+      "download_count": 5035,
       "created_at": "2026-12-20T17:35:14Z",
       "updated_at": "2026-12-20T17:35:20Z",
       "browser_download_url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/Darktable-5.8.0-x86_64.AppImage"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 317887,
       "digest": "sha256:5fe12e6bfd3f8f7e120b755365d204b9eb682c845e11dcc620b0b701092502ed",
-      "download_count": 2066,
+      "download_count": 2378,
       "created_at": "2026-12-20T17:35:14Z",
       "updated_at": "2026-12-20T17:35:14Z",
       "browser_download_url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/Darktable-5.8.0-x86_64.AppImage.zsync"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10968764,
       "digest": "sha256:9d97cf3c3adf260efd71cc79cea9ac066c6d8395e967eba64ccf20a0e32731af",
-      "download_count": 1476,
+      "download_count": 1760,
       "created_at": "2026-12-21T12:07:36Z",
       "updated_at": "2026-12-21T12:07:43Z",
       "browser_download_url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0.tar.xz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 195,
       "digest": "sha256:bd71afdfa0bb980942a0dac760e62c56bc985dd635acf9c80c9fa2c70a8dfb87",
-      "download_count": 85,
+      "download_count": 105,
       "created_at": "2026-12-21T12:07:43Z",
       "updated_at": "2026-12-21T12:07:44Z",
       "browser_download_url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0.tar.xz.asc"
