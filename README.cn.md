@@ -48,22 +48,22 @@ x install darktable
 
 ## 流行度
 
-- **Star**: 13,848 · **Fork**: 1,572 · **开放 issue**: 9,783 · **贡献者**: 586
+- **Star**: 13,861 · **Fork**: 1,574 · **开放 issue**: 9,794 · **贡献者**: 586
 
 ## 累计统计
 
-- **发布数**: 85 · **已合并 PR**: 11928 · **开放 PR**: 146 · **已关闭 issue**: 9274 · **开放 issue**: 509 · **提交数**: 49126
+- **发布数**: 85 · **已合并 PR**: 11928 · **开放 PR**: 155 · **已关闭 issue**: 9274 · **开放 issue**: 520 · **提交数**: 49126
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 189 | 56 | 37 | 56 | 262 |
-| last60d | 2026-10-28 | 2 | 471 | 92 | 97 | 103 | 874 |
-| 90d | 2026-09-28 | 3 | 683 | 101 | 206 | 140 | 1540 |
-| last180d | 2026-06-30 | 4 | 1175 | 119 | 487 | 245 | 2577 |
-| 360d | 2026-01-01 | 6 | 1945 | 140 | 858 | 387 | 4175 |
-| last720d | 2025-01-06 | 10 | 2801 | 143 | 1692 | 454 | 6375 |
+| 30d | 2026-11-28 | 2 | 182 | 65 | 33 | 67 | 262 |
+| last60d | 2026-10-29 | 2 | 460 | 100 | 96 | 114 | 874 |
+| 90d | 2026-09-29 | 3 | 679 | 109 | 202 | 150 | 1540 |
+| last180d | 2026-07-01 | 4 | 1172 | 128 | 486 | 256 | 2577 |
+| 360d | 2026-01-02 | 6 | 1942 | 149 | 857 | 398 | 4175 |
+| last720d | 2025-01-07 | 10 | 2798 | 152 | 1690 | 465 | 6366 |
 
 ## Release 资产
 
@@ -79,24 +79,6 @@ x install darktable
 | [darktable-5.8.0.tar.xz](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0.tar.xz) | 10.5 MiB | `other` |
 | [darktable-5.8.0.tar.xz.asc](https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0.tar.xz.asc) | 195 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/darktable) 上共有 **182** 个发行版报告此项目。**26** 个 ✅ 已是最新上游版本，**120** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `5.4.1` | ⚠️ outdated |
-| Debian 14 | `5.4.1` | ⚠️ outdated |
-| Debian 13 | `5.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.4.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.6.1` | ⚠️ outdated |
-| Arch | `5.6.2` | ⚠️ outdated |
-| Fedora rawhide | `5.6.1` | ⚠️ outdated |
-| Nix unstable | `5.6.2` | ⚠️ outdated |
-| Void | `5.8.0` | ✅ latest |
-| Alpine edge | `5.6.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `5.8.0` | ✅ latest |
-
 ## 改进这些数据
 
 darktable 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `darktable` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -106,4 +88,4 @@ darktable 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:34:52Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:10:35Z._
